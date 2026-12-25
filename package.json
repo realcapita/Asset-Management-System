@@ -1,0 +1,46 @@
+{
+  "name": "real-capita-ims",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --experimental-strip-types scripts/test-all.mjs",
+    "typecheck": "next typegen && tsc --noEmit --incremental false -p tsconfig.json",
+    "db:create": "node --experimental-strip-types scripts/create-database.mjs",
+    "demo": "node --experimental-strip-types scripts/run-demo.mjs",
+    "demo:reset": "node --experimental-strip-types scripts/run-demo.mjs --reset",
+    "backup": "node --experimental-strip-types scripts/backup.mjs",
+    "restore": "node --experimental-strip-types scripts/restore.mjs",
+    "check:private": "node --experimental-strip-types scripts/check-private.mjs",
+    "handover-zip": "node scripts/make-handover-zip.mjs"
+  },
+  "dependencies": {
+    "@types/pg": "^8.23.1",
+    "lucide-react": "^1.61.0",
+    "next": "^16.4.6",
+    "pg": "^8.23.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "write-excel-file": "4.1.23"
+  },
+  "optionalDependencies": {
+    "@next/swc-win32-x64-msvc": "^16.4.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "playwright": "^1.65.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5"
+  }
+}
